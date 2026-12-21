@@ -1,6 +1,6 @@
 {
   "name": "bog_card",
-  "version": "0.0.1",
+  "version": "0.0.20261221164114",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_card",
     "$bog",
@@ -230,9 +234,5 @@
     "$bog_card_contact",
     "$bog_card_icon",
     "$bog_card_footer"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
