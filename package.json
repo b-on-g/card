@@ -1,6 +1,6 @@
 {
   "name": "bog_card",
-  "version": "0.0.20261223144100",
+  "version": "0.0.20261224144057",
   "exports": {
     "node": {
       "import": "./node.mjs",
